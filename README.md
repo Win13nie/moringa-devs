@@ -9,4 +9,5 @@ README.md
 * CSS
 * JS
 * GITANDGITHUB
-*Will def add more as days goes by*
+* 
+**Will def add more as days goes by*
